@@ -1,0 +1,5 @@
+{
+  "name": "MarketGenie - AI Product Lister",
+  "description": "Instantly generate high-quality eBay and Facebook Marketplace listings from product photos using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
